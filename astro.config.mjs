@@ -11,6 +11,11 @@ export default defineConfig({
   base: '/',
   output: 'static',
 
+  // Old address from a previous version of the site; Google still requests it.
+  redirects: {
+    '/home': '/'
+  },
+
   vite: {
     plugins: [tailwindcss()]
   },
