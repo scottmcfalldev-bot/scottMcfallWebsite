@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-08 · Asheville Chamber as a channel for automation work
+- **Done:** researched ashevillechamber.org, its member directory and calendar. 1,500+ members; tiers Essential $450, Growth $950, Innovation $2,000+, up to Signature $10,000+. Essential includes directory listing, referrals, monthly networking, Business Buzz news, and a seat in an industry-exclusive networking group. Directory: Consulting/Training has 47 members (mostly HR, coaching, strategy, M&A), Computer Software and Services has 16 (mostly managed IT/security). Only Smart Shawn Consulting (member since 2024) pitches automation/AI to small businesses. No AI or automation events on the chamber calendar; the 6 Jan 2027 Smart Series is "Introduction to Lean Problem-Solving Tools". Chamber spring 2026 Helene survey: 76% reported revenue loss, 34% have fewer staff than before.
+- **Decided (recommendation, not yet Scott's call):** worth joining at Essential ($450) as a 6-month test; skip higher tiers and sponsorships for now.
+- **Next:** Scott decides whether to join. If yes: ask Jessica Kanupp (membership) whether the networking-group seat for automation/AI is open and how Smart Series speakers are picked.
+- **Ideas:** pitch a Smart Series session on finding bottlenecks; sponsorship guide PDF couldn't be read, so sponsor prices are unknown.
+
 ## 2026-11-12 · Calendly embed loading
 - **Found:** the slow booking box is Calendly's side: their booking app waits on its own `api/booking/initial_settings` call (sometimes never finishes in the in-app browser, even on calendly.com directly). Our page loads their script in under 10ms.
 - **Done:** `src/pages/index.astro`: preconnect to Calendly and widget.css moved into the head; the embed starts loading about a screen before the booking section; a calendar-shaped placeholder shows until the calendar has actually rendered (Calendly's `event_type_viewed`, or a `page_height` over 200px, with a 12s fallback); "Calendar slow to load? Open it in Calendly" link under the box. Build passes; checked in a local preview (calendar fades in, placeholder works, calculator popup still works).
